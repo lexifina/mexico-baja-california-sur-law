@@ -1,6 +1,6 @@
-(DEROGADO ÚLTIMO PÁRRAFO, B.O. 30 DE NOVIEMBRE DE 2022)
-(ADICIONADO, B.O. 30 DE NOVIEMBRE DE 2022)
-Artículo 201 Bis. El delito a que se refiere el artículo anterior se perseguirá por querella, excepto cuando se cometa con la participación de dos o más personas, con el uso de armas de fuego o punzocortantes y se deje cicatriz permanente en alguna parte del cuerpo o se tengan documentados antecedentes o denuncias de violencia familiar cometidos por el mismo agresor contra la víctima, o cuando esta última:
+(REFORMADO PRIMER PÁRRAFO, B.O. 14 DE AGOSTO DE 2024)
+Artículo 201 Bis. Los delitos a que se refieren los artículos anteriores se perseguirán por querella, excepto cuando se cometan con la participación de dos o más personas, con el uso de armas de fuego o punzocortantes y se deje cicatriz permanente en alguna parte del cuerpo o se tengan documentados antecedentes o denuncias de violencia familiar cometidos por el mismo agresor contra la víctima, o según corresponda, cuando esta última:
+(ADICIONADA, B.O. 30 DE NOVIEMBRE DE 2022)
 I. Sea menor de edad, incapaz o no tenga la capacidad de comprender el significado del hecho;
 (ADICIONADA, B.O. 30 DE NOVIEMBRE DE 2022)
 II. Presente una discapacidad sensorial, física o mental, total o parcial, temporal o permanente;
